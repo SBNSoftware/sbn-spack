@@ -21,6 +21,7 @@ class SbndaqArtdaqCore(CMakePackage):
     git = "https://github.com/SBNSoftware/sbndaq-artdaq-core.git"
     list_url = "https://api.github.com/repos/SBNSoftware/sbndaq-artdaq-core/tags"
 
+    version("1.10.06.02", sha256="2e1b0dcdafbeb3500dd15e96e3665dce65cefc15371f9bbec6eb91a4fa701772")
     version("1.10.06.01", sha256="471b6fec70404b6a0301be8191e6d000dbad10bb0452d6efe89b93cd281577c6")
     version("1.10.06", sha256="45a0d2fe62226c2111992bd0b0c020b3dcdd406a3fdf13db6bdc0fb1a1e3ee40")
     version("v1_10_08", sha256="2dae0e0952c6005978b8f0f58cb02448805293b0a9788c59484e5da368ec0c9a")

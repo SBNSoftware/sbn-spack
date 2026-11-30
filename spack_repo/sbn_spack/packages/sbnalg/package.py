@@ -28,6 +28,7 @@ class Sbnalg(CMakePackage):
     depends_on("cetmodules")
 
     version("develop", branch="develop", get_full_repo=True)
+    version("11.00.00", sha256="450a3bb6bb0fe1113359252688afb75235c1dd832854d834f06176d1c4ff866b")
     version("10.32.00", sha256="72072a84c81f9a58e1128d38eff79e1959dcb45ff698d28b9d4f31e0e733ea3a")
     version("10.27.00", sha256="2d4fcce2efa5fc97f45ec726e43cb4c6e7cdc07e515fbab84282377483f6ba16")
     version("10.26.00", sha256="1b5456ee1d486e8fe3960bdf8e1de13f657b94bcbc489165cc63e8421cfc560c")
