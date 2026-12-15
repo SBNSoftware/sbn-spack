@@ -39,6 +39,7 @@ class Sbnanaobj(CMakePackage):
 
 
     version("develop", branch="develop", get_full_repo=True)
+    version("11.01.00", sha256="e913eeaccda1bcd3d94377b357d40d467c6a6d48560bb4973df38858d1835426")
     version("11.00.00", sha256="c30d0e2c4f446a5d4c9b165001f642e7b951b1f09de5dbcb349ac8d1d3e29859")
     version("10.32.00", sha256="bea371635e5afd2cc4ed8baddd72719aa652a1e2e7f33184e5d054309d934197")
     version("10.27.00", sha256="65e7606ab90770f219341f38f7b0111246591aed1e639783c800b26696b0fc8f")
