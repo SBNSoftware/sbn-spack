@@ -21,6 +21,7 @@ class Sbnobj(CMakePackage):
     list_url = "https://github.com/SBNSoftware/sbnobj/tags"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("10.14.02.10", sha256="6da154e0ea7f0934f772b91b6db4de5e3b536a1d857af2c3520337347bd8a24c")
     version("11.01.00", sha256="2c3479487ebc7946aab93975d31dcf08bb308a33cd94ad029dcdea41dd76d1a4")
     version("11.00.00", sha256="82b5ff5fd4322f25232e9f2093054ae90c8b3a3d7ae5d7d3f657aa6209d32636")
     version("10.31.00.02", sha256="066f025b23e50cbdd9e2bb5cf1ccfa2aadce8bb0881889fb9586850f1564cb40")
