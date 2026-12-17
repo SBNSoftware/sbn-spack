@@ -31,6 +31,7 @@ class Sbndata(Package):
     homepage = "https://www.example.com"
     url = "https://github.com/SBNSoftware/sbndata/archive/refs/tags/v01_07.tar.gz"
 
+    version("01.12", sha256="2a4a8e1207cd16d677dd31678e613539672e64f6e0c38bec3061652ba8e2915f")
     version("01_10", sha256="fd489b98e1f1fbb5475b6d1628e73d76ce8fa063e224cb78767ad52e9b02cb2f")
     version("01_09", sha256="d7f73495b316e1a32a7c557db20a29ed7e971cff354ba8d499f80d42c901ce5a")
     version("01_08", sha256="758619e7b6998bc048272ffb731ee759a79f400cdf04b12ae6ad16fda97eec35") 

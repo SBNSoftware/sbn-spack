@@ -34,6 +34,7 @@ class Sbncode(CMakePackage):
     git = "https://github.com/SBNSoftware/sbncode.git"
 
     version("develop", branch="develop", get_full_repo=True)
+    version("11.02.01", tag="v11_02_01", submodules=True)
     version("10.14.02.11", tag="v10_14_02_11", submodules=True)
     version("11.01.00", tag="v11_01_00", submodules=True)
     #version("11.00.00", tag="v11_00_00", submodules=True, get_full_repo=True)
